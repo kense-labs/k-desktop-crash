@@ -1,6 +1,6 @@
 # k-desktop-crash
 
-K1340 · 崩溃报告展示 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1340 · 崩溃报告展示 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 桌面崩溃报告摘要与栈帧截断器，校验信号编号并按最大展示深度截断栈回溯帧数并计算指纹哈希。
 
@@ -11,7 +11,7 @@ K1340 · 崩溃报告展示 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import desktop_crash;`：
 
 ```sh
-k add kense-labs/k-desktop-crash --version "^0.1.0"
+k add kense-labs/k-desktop-crash --version "^0.1.1"
 k lock
 k audit
 ```
