@@ -1,0 +1,8 @@
+{
+  "scope": "桌面崩溃报告摘要与栈帧截断器，校验信号编号并按最大展示深度截断栈回溯帧数并计算指纹哈希。",
+  "domain": "信号编号、栈帧总数与截断深度共 48 组崩溃报告验证。",
+  "mutant": [
+    "    let shown = if frames > max_frames { max_frames } else { frames };",
+    "    let shown = frames;"
+  ]
+}
