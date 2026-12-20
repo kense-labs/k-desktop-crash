@@ -11,5 +11,8 @@ fn main() {
 
     let full = desktop_crash::format_crash(6, 4, 8, 128);
     assert(full.ok && full.shown_frames == 4 && !full.truncated);
+    assert(desktop_crash::crash_diagnostic(0) == "ok");
+    assert(desktop_crash::crash_diagnostic(1) == "invalid_crash_signal_or_frames");
+    assert(desktop_crash::crash_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
