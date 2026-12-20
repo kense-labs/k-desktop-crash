@@ -1,7 +1,7 @@
 namespace desktop_crash;
 
 import std;
-import .internal.core;
+import .internal.desktop_crash_core;
 
 struct CrashSummary {
     ok:           bool = false,
@@ -22,6 +22,6 @@ fn format_crash(signal_no: i64, frames: i64, max_frames: i64, fault_addr: i64) -
         return CrashSummary { ok: false, rc: 1, .. };
     }
     let shown = if frames > max_frames { max_frames } else { frames };
-    let fp = core::crash_fingerprint(signal_no, fault_addr);
+    let fp = desktop_crash_core::crash_fingerprint(signal_no, fault_addr);
     return CrashSummary { ok: true, rc: 0, shown_frames: shown, truncated: frames > max_frames, fingerprint: fp };
 }
